@@ -1,0 +1,19 @@
+{
+  "merkleRoot": "0x214e86ceaf209fb2045a2b28a51694c494a98e84b509d324d63d9288fe9346b2",
+  "distributions": [
+    {
+      "address": "0x3d98ee6aE0db37007887a8c83bD7A615581CCA32",
+      "amount": "100000000000000000000",
+      "proof": [
+        "0xd2cf548d6072082dc00d9e81f9762d64462db599a421472aaa7daa279d22901d"
+      ]
+    },
+    {
+      "address": "0xFDBb813E40D733C92C80887623B4715c8AF6aAb3",
+      "amount": "200000000000000000000",
+      "proof": [
+        "0x6ba2390f52e1366c9f5ec0474db2cdc25923a4ffbc50d878594f0d28d34b875d"
+      ]
+    }
+  ]
+}
